@@ -30,6 +30,9 @@ go install github.com/Senitdev/gscan
 
 L'exécutable sera installé dans `~/go/bin`.
 
+````
+Sur Windows n'oubliez pas d'ajouter gscan sur les variable d'environnement
+
 ---
 
 ## 🚀 Utilisation
